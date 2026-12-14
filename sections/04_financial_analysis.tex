@@ -1,0 +1,89 @@
+\section{Financial analysis}\label{sec:financial}
+% Figures marked \verify must be copied from the audited FY2025 Financial
+% Statements (F01): cash-flow statement and statement of financial position.
+
+\subsection{Selected figures}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Selected financial figures, \Company{} consolidated (\Currency{} unless stated)}\label{tab:fin}
+\begin{tabularx}{\textwidth}{L l r r r l}
+\toprule
+\textbf{Item} & \textbf{Statement} & \textbf{\FY{}} & \textbf{\FYprev{}} & \textbf{$\Delta$\,\%} & \textbf{Source} \\
+\midrule
+Revenue                          & IS    & 73,420 & 69,230 & +6.1 & \src{F02}{p.~5} \\
+EBIT Adjusted                    & APM   & 7,128  & 5,354  & +33.1 & \src{F02}{p.~5} \\
+Net income (attrib.\ to owners)  & IS    & 5,221  & 4,232  & +23.4 & \src{F02}{p.~5} \\
+Cash provided by operating activities & CFS & \tbd{} & \tbd{} & \tbd{} & \verify{F01, p.~6-7} \\
+Capital expenditure (PP\&E + intangibles) & CFS & \tbd{} & \tbd{} & \tbd{} & \verify{F01, p.~6-7} \\
+FCF before customer financing    & APM   & 4,574  & 4,463  & +2.5 & \src{F02}{p.~5} \\
+Inventories                      & BS    & \tbd{} & \tbd{} & \tbd{} & \verify{F01, p.~xx} \\
+Contract liabilities             & BS    & \tbd{} & \tbd{} & \tbd{} & \verify{F01, p.~xx} \\
+Net cash position                & APM   & 12,171 & 11,753 & +3.6 & \src{F02}{p.~5} \\
+Commercial aircraft deliveries (units) & MR & 793 & 766 & +3.5 & \src{F02}{p.~1} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\raggedright\footnotesize
+IS = income statement; BS = statement of financial position; CFS = statement of cash flows;
+APM = alternative performance measure defined by the company; MR = management report.
+Figures copied from the spreadsheet (tab \texttt{2\_Financial\_Data}).
+\end{table}
+
+\subsection{Key ratios and trends}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Selected ratios (calculated in tab \texttt{3\_Ratios})}\label{tab:ratios}
+\begin{tabularx}{\textwidth}{L r r L}
+\toprule
+\textbf{Ratio} & \textbf{\FY{}} & \textbf{\FYprev{}} & \textbf{What it tells us} \\
+\midrule
+EBIT Adjusted margin (group)        & 9.7\,\%  & 7.7\,\%  & Up, mostly because \FYprev{} included \texteuro{}\,1.3\,bn of Space charges \\
+EBIT Adjusted margin (commercial aircraft) & 10.4\,\% & 10.1\,\% & Core aircraft business only marginally more profitable \\
+FCF before cust.\ fin.\ / revenue    & 6.2\,\%  & 6.4\,\%  & Cash generation flat while revenue grew \\
+FCF before cust.\ fin.\ / net income & 0.88 & 1.05 & Distorted by one-offs (see below) \\
+Self-financed R\&D / revenue        & 4.3\,\%  & 4.7\,\%  & R\&D intensity slightly lower \\
+CapEx / revenue                     & \tbd{}   & \tbd{}   & \verify{from F01} investment intensity of the ramp-up \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\raggedright\footnotesize
+Commercial-aircraft margin = segment EBIT Adjusted / segment revenue (5,470/52,577; 5,093/50,646) \src{F02}{p.~6}.
+FCF before customer financing is an APM; net income is IFRS.
+\end{table}
+
+\subsection{Profitability, cash generation and investment intensity}
+\Fact Revenues grew 6\,\% on 3.5\,\% more deliveries and growth in services, despite the
+weaker US dollar. EBIT Adjusted rose 33\,\% to \texteuro{}\,7.1\,bn \src{F02}{pp.~1-2}.
+Reported EBIT grew less, by 15\,\% to \texteuro{}\,6.1\,bn, because of \texteuro{}\,$-1.0$\,bn of
+adjustments. The largest is \texteuro{}\,$-624$\,m of dollar working-capital mismatch, which
+reflects the gap between transaction date and delivery date \src{F02}{p.~3}.
+
+\Interpretation In the commercial aircraft segment, which carries the \Product{}, the margin
+moved only from 10.1\,\% to 10.4\,\%: higher deliveries and hedge rates were partly offset by
+tariffs \src{F02}{p.~2}. Aircraft are priced in US dollars while much of the cost base is in
+euros, so tariffs and the EUR/USD rate reach the income statement directly; Airbus's 2026
+guidance explicitly ``includes the impact of currently applicable tariffs'' \src{F02}{p.~4}.
+The fall in FCF / net income from 1.05 to 0.88 is mostly a base effect: \FYprev{} net income
+was reduced by largely non-cash Space charges, and \FY{} includes non-cash revaluation gains
+in the financial result \src{F02}{p.~3}. Free cash flow itself was stable at about
+\texteuro{}\,4.5\,bn, and is guided at about the same level for 2026 \src{F02}{p.~4}.
+
+\subsection{Profit is not cash}
+\Fact Over the first nine months of 2025, FCF before customer financing was
+\texteuro{}\,$-914$\,m, which Airbus attributed to an inventory build-up supporting
+fourth-quarter deliveries and the production ramp-up \src{F05}{web}. The full-year figure of
+\texteuro{}\,4.6\,bn therefore depended on a strongly concentrated fourth quarter.
+
+\Interpretation Revenue is recognised at delivery, while engines, aerostructures and labour are
+paid months earlier, so cash is tied up in inventories. Customer pre-delivery payments, recorded
+as contract liabilities, partly finance this gap. When an engine is missing, a nearly finished
+aircraft without engines (a ``glider'') stays in inventory: the cost has been paid, but neither
+revenue nor the final payment arrives.
+\verify{quantify with change in inventories and contract liabilities from F01 cash-flow statement}
+
+\subsection{Main financial trade-off or risk}
+\Judgement The key trade-off is \emph{growth versus cash conversion}. Each rate step requires
+inventory and capital expenditure before deliveries take place. With net cash of
+\texteuro{}\,12.2\,bn at year-end \src{F02}{p.~3}, the illustrative outlay of
+\texteuro{}\,900\,m (about 20\,\% of one year's FCF) is affordable. The risk is not solvency:
+it is that capital sits in buildings and gliders if engines do not follow.

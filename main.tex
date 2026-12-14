@@ -1,0 +1,151 @@
+% =====================================================================
+%  Final Group Assignment — Management & Entrepreneurship (FCUP 2026-27)
+%  Report template (Overleaf: compiler pdfLaTeX, bibliography Biber)
+% ---------------------------------------------------------------------
+%  Page limit: 10–14 pages EXCLUDING cover, contents, references and
+%  appendices. The body uses arabic numbers starting at 1 on the
+%  Executive summary -> the last arabic page number = pages counted.
+%  References are numbered R-1, R-2...; appendices A-1, A-2...
+%
+%  Placeholders:  \todo{...}   (red)    = text still to write
+%                 \verify{...} (orange) = fact not yet checked at source
+%  Before submitting, search the PDF/source for "TODO" and "VERIFY":
+%  there must be none left.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xltabular}  % tables that can break across pages (Appendix B)
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{caption}
+\usepackage{float}
+\floatplacement{table}{H}   % tables stay where they are written (no gaps, no orphan headings)
+\floatplacement{figure}{H}
+\usepackage{tocloft}
+\setlength{\cftbeforesecskip}{0.45em}  % contents fit on one page
+\usepackage[table]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{csquotes}
+\usepackage[style=authoryear,dashed=false,date=year,urldate=iso,seconds=false,backend=biber,maxcitenames=2,uniquename=false]{biblatex}
+\usepackage[hidelinks]{hyperref}  % keeps the PDF searchable/copyable
+\usepackage{xurl}  % break long URLs anywhere (bibliography)
+\addbibresource{references.bib}
+\DefineBibliographyExtras{english}{\renewcommand*{\bibrangedash}{-}}  % short hyphen in page ranges
+% Cleaner reference list: no "URL:" label, "accessed YYYY-MM-DD", ragged right (no stretched URLs)
+\DeclareFieldFormat{url}{\url{#1}}
+\DefineBibliographyStrings{english}{urlseen={accessed}}
+\renewcommand*{\bibfont}{\small\raggedright}
+
+\setlist{leftmargin=1.4em, itemsep=0.15em, topsep=0.3em}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{0.35em}
+\graphicspath{{figures/}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% ---------------------------------------------------------------------
+%  Case details — change here once, used everywhere
+% ---------------------------------------------------------------------
+\newcommand{\Company}{Airbus SE}
+\newcommand{\Ticker}{AIR}
+\newcommand{\Exchange}{Euronext Paris}
+\newcommand{\Product}{A321XLR}
+\newcommand{\Decision}{investment in additional A321XLR-dedicated production capacity}
+\newcommand{\FY}{FY2025}                          % latest audited year
+\newcommand{\FYprev}{FY2024}                      % comparator
+\newcommand{\Currency}{\texteuro{}\,m}           % unit used in tables
+\newcommand{\ReportTitle}{\Product: stage the capacity, test the demand}
+
+% ---------------------------------------------------------------------
+%  Helper macros
+% ---------------------------------------------------------------------
+\definecolor{todored}{RGB}{200,30,30}
+\definecolor{verifyorange}{RGB}{215,110,0}
+\definecolor{factblue}{RGB}{25,85,165}
+\definecolor{assumporange}{RGB}{200,105,0}
+\definecolor{bmcgrey}{RGB}{245,245,245}
+
+\newcommand{\todo}[1]{{\color{todored}\textbf{[TODO: #1]}}}
+% Short placeholder for table cells
+\newcommand{\tbd}{{\color{todored}\scriptsize\textbf{TODO}}}
+\newcommand{\verify}[1]{{\color{verifyorange}\textbf{[VERIFY: #1]}}}
+
+% Source / assumption IDs — same IDs as tabs 1_Sources and 4_Assumptions
+% of the spreadsheet. Usage: \src{F03}{p.~123}  \assump{P02}
+\newcommand{\src}[2]{{\color{factblue}[#1, #2]}}
+\newcommand{\assump}[1]{{\color{assumporange}[#1]}}
+
+% Labels to separate evidence / assumption / interpretation / judgement
+\newcommand{\evlabel}[2]{\textsf{\small\colorbox{#1!12}{\textcolor{#1}{\textbf{#2}}}}\,}
+\newcommand{\Fact}{\evlabel{factblue}{Evidence}}
+\newcommand{\Assumption}{\evlabel{assumporange}{Assumption}}
+\newcommand{\Interpretation}{\evlabel{teal}{Interpretation}}
+\newcommand{\Judgement}{\evlabel{violet}{Judgement}}
+
+% Box for figures constructed for teaching purposes (required by the brief)
+\newtcolorbox{illustrative}[1][]{colback=assumporange!6, colframe=assumporange,
+  fonttitle=\bfseries\sffamily, title={Illustrative figures - not disclosed by \Company{}#1},
+  boxrule=0.6pt, arc=1pt, left=4pt, right=4pt, top=3pt, bottom=3pt}
+
+% Box for the elevator pitch / key messages
+\newtcolorbox{keybox}[1][]{colback=factblue!5, colframe=factblue!70, boxrule=0.5pt,
+  arc=1pt, fonttitle=\bfseries\sffamily, title={#1}}
+
+% =====================================================================
+\begin{document}
+
+% ---- Cover (not counted) -------------------------------------------
+\pagenumbering{gobble}
+\input{sections/00_cover}
+
+% ---- Contents (not counted) ----------------------------------------
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+% ---- List of tables on its own page, after the contents -------------
+\clearpage
+\listoftables
+% \listoffigures   % enable when the report contains figures
+
+% ---- Body (COUNTED: max 14 pages) ----------------------------------
+\clearpage
+\pagenumbering{arabic}
+\input{sections/01_executive_summary}   % ~1 p.
+\input{sections/02_company_product}     % A  ~1.5 p.
+\input{sections/03_strategy_market}     % B  ~2.5 p.
+\input{sections/04_financial_analysis}  % C  ~2.5 p.
+\input{sections/05_commercialisation}   % D  ~1.5 p.
+\input{sections/06_business_model}      % E  ~1.5 p.
+\input{sections/07_decision_uncertainty}% F+G ~2.5 p.
+\input{sections/08_recommendation}      % G  ~0.5 p. + AI-use statement
+
+% ---- References (not counted) --------------------------------------
+\clearpage
+\pagenumbering{arabic}
+\renewcommand{\thepage}{R-\arabic{page}}
+\nocite{airbus_fs_2025,airbus_pr_fy2025,airbus_pr_9m2025,airbus_xlr_cert,airlinegeeks_xlr,cirium_xlr,reuters_xlr_delay,boeing_73710,keyaero_757,flightglobal_a380,airbus_pr_fy2020,simpleflying_owners}
+\printbibliography[heading=bibintoc,title={References}]
+
+% ---- Appendices (not counted) --------------------------------------
+\clearpage
+\appendix
+\pagenumbering{arabic}
+\renewcommand{\thepage}{A-\arabic{page}}
+\input{appendices/A_business_model_canvas}
+\input{appendices/B_evidence_assumptions}
+\input{appendices/C_ai_use_log}
+
+\end{document}
