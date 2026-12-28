@@ -1,35 +1,65 @@
 \clearpage
 \section{Evidence and assumptions}\label{app:evidence}
-% Type: F = fact from a source; P = assumption (illustrative).
+% Table 1 = facts (F), same IDs as tab 1_Sources of the spreadsheet.
+% Table 2 = assumptions (P), same IDs and values as tab 4_Assumptions; scenarios from tab 7_Scenarios.
 
-{\small
-\begin{xltabular}{\textwidth}{l c L L c}
+\subsection{Evidence: disclosed or published facts}
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{8.2cm} L@{}}
 \toprule
-\textbf{ID} & \textbf{Type} & \textbf{Claim / value} & \textbf{Source (page) or justification} & \textbf{Confidence} \\
+\textbf{ID} & \textbf{What it supports} & \textbf{Source (page)} \\
 \midrule
 \endhead
-F01 & F & Statements of cash flows and financial position, \FY{} vs \FYprev{} & \Company{}, FY2025 Financial Statements (audited) \verify{pages} & - \\
-F02 & F & Revenue, EBIT, net income, FCF, net cash, deliveries, backlog, adjustments, rate targets, tariffs & \Company{}, FY2025 results press release, 19 Feb 2026, pp.~1-8 & - \\
-F03 & F & \Product{} certification (EASA Jul 2024 CFM; Feb 2025 P\&W); range $\sim$4,700\,nm & Airbus, A321XLR certification page & - \\
-F04 & F & First delivery to Iberia, 30 Oct 2024 & AirlineGeeks (2024) & - \\
-F05 & F & 9M 2025 FCF b.c.f.\ \texteuro{}\,$-914$\,m due to inventory build-up & \Company{}, 9M 2025 results press release & - \\
-F06 & F & \Product{} firm backlog 461 (Sep 2025); A321neo market value $\sim$US\$62\,m; fit with premium vs low-cost models & Cirium Ascend Consultancy (2025) & - \\
-F07 & F & Entry into service moved from end-2023 to 2024 for rear-centre-tank certification & Reuters, via Euronews (2022) & - \\
-F08 & F & Boeing 737-10 certified 20 Oct 2026; range up to 3,100\,nm & Boeing (2026) & - \\
-F09 & F & Boeing 757: 1,050 built; production ended Oct 2004 & Key.aero & - \\
-F10 & F & A380: 251 delivered, last in Dec 2021 after Emirates cut 39 orders & FlightGlobal (2021) & - \\
-F11 & F & Airbus deliveries 566 in 2020 vs 863 in 2019 & \Company{}, FY2020 results press release & - \\
-F12 & F & State shareholders France and Germany $\sim$10.8\,\% each, Spain $\sim$4.1\,\% & Secondary sources \verify{Airbus URD} & - \\
-\midrule
-P01 & P & Outlay \texteuro{}\,900\,m; 10-year depreciation; terminal value at book value after 5 years & Order of magnitude of a new assembly cell \verify{compare with group CapEx, F01} & L \\
-P02 & P & +24 units/yr at full rate (12 in Y1), with engines secured & 2 aircraft/month on top of the rate 70-75 plan (F02) & M \\
-P03 & P & Net price \texteuro{}\,60\,m per aircraft & A321neo value $\sim$US\$62\,m (F06) plus range premium, minus discounts & L \\
-P04 & P & Unit cost \texteuro{}\,48\,m (20\,\% contribution); fixed costs \texteuro{}\,80\,m/yr & 14.4\,\% EBITDA margin vs 10.4\,\% segment EBIT Adj.\ margin (F02) & L \\
-P05 & P & Tax rate 25\,\%; losses offset within the group & Approx.\ statutory rates in main countries & M \\
-P06 & P & Working capital 5\,\% of next-year revenue, net of pre-delivery payments & Tested at 15\,\% and 25\,\% & L \\
-P07 & P & Discount rate 9\,\% nominal & Assumed cost of capital; tested at 7-11\,\% & M \\
-P08 & P & Half of unit cost in USD (for the dollar test) & Engines and many parts priced in USD & L \\
-P09 & P & Case B premium over A321neo: \texteuro{}\,8\,m price, \texteuro{}\,4\,m cost & Illustrative; not disclosed & L \\
+F02 & Income statement, financial position and cash flows, \FY{} vs \FYprev{}; aircraft sales \texteuro{}\,46,016\,m; technical equipment \texteuro{}\,7,517\,m; tax & \Company{}, audited Financial Statements 2025, pp.~3, 5-7, 21-23, 26, 28, 31 \\
+F03 & EBIT Adjusted (group and segment), free cash flow, net cash, 607 A320 Family deliveries, rate 70-75 target, tariffs & \Company{}, FY2025 results press release, pp.~1-8 \\
+F04 & 793 deliveries, 889 net orders, backlog of 8,754 aircraft & \Company{}, Annual Review 2025, p.~13 \\
+F07 & Cost of capital, Aerospace/Defense, Europe: 9.0\,\% in EUR (10.1\,\% in USD) & Damodaran, NYU Stern (Jan 2026) \\
+F08 & \Product{} certification (Jul 2024 CFM; Feb 2025 P\&W); range $\sim$4,700\,nm & Airbus, A321XLR certification page \\
+F09 & First delivery to Iberia, 30 Oct 2024 & AirlineGeeks (2024) \\
+F10 & 9M 2025 free cash flow before customer financing \texteuro{}\,$-914$\,m (inventory build-up) & \Company{}, 9M 2025 results press release \\
+F11 & \Product{} firm backlog 461 (Sep 2025); A321neo value $\sim$US\$62\,m; fit with premium routes & Cirium Ascend Consultancy (2025) \\
+F12 & Entry into service moved from end-2023 to 2024 (rear centre tank) & Reuters, via Euronews (2022) \\
+F13 & Boeing 737-10 certified 20 Oct 2026; range up to 3,100\,nm & Boeing (2026) \\
+F14 & Boeing 757: 1,050 built; production ended Oct 2004 & Key.aero \\
+F15 & A380: 251 delivered; last in Dec 2021 & FlightGlobal (2021) \\
+F16 & Deliveries of 566 in 2020 vs 863 in 2019 & \Company{}, FY2020 results press release \\
+F17 & State shareholders: France and Germany $\sim$10.8\,\% each, Spain $\sim$4.1\,\% & Simple Flying \verify{Airbus URD} \\
 \bottomrule
 \end{xltabular}
+\par\smallskip\raggedright
+Same IDs as tab \texttt{1\_Sources}. F01, F05 and F06 are listed there but not cited in this report.\par
+}
+
+\clearpage
+\subsection{Assumptions: illustrative, not disclosed by \Company{}}
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.3cm} r >{\raggedleft\arraybackslash}p{2.35cm} L c@{}}
+\toprule
+\textbf{ID} & \textbf{Assumption} & \textbf{Base} & \textbf{Pess. / Opt.} & \textbf{Basis for the base value} & \textbf{Conf.} \\
+\midrule
+\endhead
+P01 & Outlay at Y0 (\Currency{}) & 113.8 & 130.8 / 102.4 & Accounts: equipment per annual delivery (7,517 / 793) $\times$ 12 units [F02, p.~31; F04] & M \\
+\textbf{P02}$^{\dagger}$ & Extra units per year at full rate & 12 & 9 / 14 & Judgement: about one more aircraft a month, 2\,\% of A320 Family deliveries [F03, p.~1] & L \\
+P03 & Net price per unit (\Currency{}) & 58.0 & 55.1 / 58.0 & Accounts: aircraft sales / deliveries (46,016 / 793), net of discounts [F02, p.~21; F04] & M \\
+\textbf{P04}$^{\dagger}$ & EBITDA margin & 10.4\,\% & 8.3\,\% / 14.0\,\% & Accounts: segment EBIT Adjusted margin (5,470 / 52,577) as a conservative proxy [F03, p.~6] & L \\
+P05 & Tax rate & 21.9\,\% & 30.0\,\% / 21.9\,\% & Accounts: group effective rate (1,390 / 6,350) [F02, pp.~3, 26] & H \\
+P06 & Working capital (\% of revenue) & 0\,\% & 0\,\% / 0\,\% & Accounts: contract liabilities exceed inventories [F02, pp.~5-6]; also tested at 10\,\% & M \\
+P07 & Discount rate & 10.0\,\% & 13.0\,\% / 9.0\,\% & External: 9.0\,\% sector cost of capital [F07] plus about 1 p.p.\ for project risk & M \\
+P08 & Ramp-up in Y1 & 50\,\% & 25\,\% / 75\,\% & Judgement: A320 Family needs about two years to reach rate 70-75 [F03, p.~2] & L \\
+P09 & Ramp-up in Y2 & 100\,\% & 75\,\% / 100\,\% & Judgement: full rate from the second year & L \\
+P10 & Useful life (years) & 5 & 5 / 5 & Accounts: jigs and tools depreciated over 5 years [F02, p.~31] & H \\
+P11 & Salvage value at Y5 & 0 & 0 / 0 & Model convention: fully depreciated & M \\
+\midrule
+P12 & Phase 1 share of capacity & 50\,\% & - & Judgement: 6 of the 12 aircraft a year first & M \\
+P13 & Staging cost premium & 10\,\% & - & Judgement: two mobilisations; no public data & L \\
+P14 & Learning milestone & end of Y2 & - & Model convention: phase 2 is built only if the milestone is met & H \\
+P15 & Confidence in demand needed for full commitment & 46.2\,\% & - & Computed, not assumed: point at which full and staged commitment are equal & M \\
+P16 & Units per year if demand is not confirmed & 6 & - & Judgement: only phase 1 volume is sold (P02 $\times$ P12) & L \\
+\bottomrule
+\end{xltabular}
+\par\smallskip\raggedright
+$^{\dagger}$ Critical assumption tested in the Discovery-Driven Plan (tab \texttt{8\_DDP}).
+Conf.\ = confidence: H high, M medium, L low. Source tags are the report IDs of the table above.
+Pessimistic and optimistic values are justified one by one in tab \texttt{7\_Scenarios}; P12-P16 apply only to the staged
+option (tab \texttt{5b\_Staged}).\par
 }

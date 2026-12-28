@@ -6,20 +6,26 @@
   \draw[black!55, fill=bmcgrey] (#1,#2) rectangle ++(#3,#4);
   \node[anchor=north west, text width=#3cm-0.3cm, align=flush left, font=\footnotesize, inner sep=0pt]
     at ($(#1,#2)+(0.15,#4-0.15)$) {\textbf{\textsf{#5}}\\[0.4em]#6};}
+% Circled numbers = the three connections discussed in Section 6
+\newcommand{\conn}[1]{\tikz[baseline=(c.base)]\node[circle, fill=factblue, text=white, inner sep=1.1pt,
+  font=\sffamily\bfseries\tiny] (c) {#1};}
+\newcommand{\ssrc}[1]{{\color{factblue}\scriptsize[#1]}}
 \begin{center}
 \resizebox{\textwidth}{!}{%
 \begin{tikzpicture}
 % top row: 5 columns x 3.2 cm, height 11 cm (split boxes 5.5 cm each)
-\bmc{0}{4}{3.2}{11}{Key partners}{\textbullet~Engine makers (CFM, Pratt \& Whitney)\\[0.3em] \textbullet~Aerostructure and systems suppliers\\[0.3em] \textbullet~Lessors (buy and carry residual-value risk)\\[0.3em] \textbullet~Regulators (EASA, FAA)}
+\bmc{0}{4}{3.2}{11}{Key partners}{\textbullet~Engine makers (CFM, Pratt \& Whitney): the binding constraint \ssrc{F03, p.~2} \conn{3}\\[0.3em] \textbullet~Aerostructure and systems suppliers\\[0.3em] \textbullet~Lessors (buy and carry residual-value risk) \conn{2}\\[0.3em] \textbullet~Regulators (EASA, FAA) \ssrc{F12}}
 \bmc{3.2}{9.5}{3.2}{5.5}{Key activities}{\textbullet~Design and certification\\[0.3em] \textbullet~Final assembly (A320 Family lines)\\[0.3em] \textbullet~Engine and slot allocation\\[0.3em] \textbullet~Sales campaigns}
 \bmc{3.2}{4}{3.2}{5.5}{Key resources}{\textbullet~A320 Family platform and type certificate\\[0.3em] \textbullet~Rear-centre-tank know-how\\[0.3em] \textbullet~Assembly network\\[0.3em] \textbullet~Installed base of A320 operators}
-\bmc{6.4}{4}{3.2}{11}{Value propositions}{\textbullet~Up to $\sim$4,700\,nm range in a single-aisle\\[0.3em] \textbullet~Lower trip cost than a wide-body on thin long-haul routes\\[0.3em] \textbullet~Commonality with A320 fleets (crews, spares, maintenance)\\[0.3em] \textbullet~Opens point-to-point routes}
+\bmc{6.4}{4}{3.2}{11}{Value propositions}{\textbullet~Up to $\sim$4,700\,nm range in a single-aisle \ssrc{F08} \conn{1}\\[0.3em] \textbullet~Lower trip cost than a wide-body on thin long-haul routes\\[0.3em] \textbullet~Commonality with A320 fleets (crews, spares, maintenance)\\[0.3em] \textbullet~Opens point-to-point routes}
 \bmc{9.6}{9.5}{3.2}{5.5}{Customer relationships}{\textbullet~Long-term purchase agreements\\[0.3em] \textbullet~Dedicated account management\\[0.3em] \textbullet~In-service support}
 \bmc{9.6}{4}{3.2}{5.5}{Channels}{\textbullet~Direct sales to airlines\\[0.3em] \textbullet~Sales via lessors\\[0.3em] \textbullet~Airbus services network}
-\bmc{12.8}{4}{3.2}{11}{Customer segments}{\textbullet~Network airlines (premium thin routes)\\[0.3em] \textbullet~Long-haul low-cost airlines\\[0.3em] \textbullet~Aircraft lessors\\[0.3em] \textbullet~Existing A320 Family operators}
+\bmc{12.8}{4}{3.2}{11}{Customer segments}{\textbullet~Network airlines (premium thin routes) \ssrc{F11} \conn{1}\\[0.3em] \textbullet~Long-haul low-cost airlines\\[0.3em] \textbullet~Aircraft lessors \conn{2}\\[0.3em] \textbullet~Existing A320 Family operators}
 % bottom row: 2 x 8 cm, height 4 cm
-\bmc{0}{0}{8}{4}{Cost structure}{\textbullet~Bought-in engines and structures (largest share)\\[0.3em] \textbullet~Assembly labour and facilities (capex, depreciation)\\[0.3em] \textbullet~R\&D and certification (largely sunk)\\[0.3em] \textbullet~Working capital (inventory, gliders), partly financed by pre-delivery payments}
-\bmc{8}{0}{8}{4}{Revenue streams}{\textbullet~Aircraft sales at delivery (net of discounts, priced in USD)\\[0.3em] \textbullet~Services: spares, training, support}
+\bmc{0}{0}{8}{4}{Cost structure}{\textbullet~Bought-in engines and structures (largest share; inference) \conn{3}\\[0.3em] \textbullet~Assembly labour and facilities (capex, depreciation)\\[0.3em] \textbullet~R\&D and certification (largely sunk)\\[0.3em] \textbullet~Working capital (inventory, gliders), financed by customer advances: group contract liabilities \texteuro{}\,58.6\,bn vs inventories \texteuro{}\,41.7\,bn \ssrc{F02, pp.~5-6}}
+\bmc{8}{0}{8}{4}{Revenue streams}{\textbullet~Aircraft sales at delivery (net of discounts, priced in USD)\\[0.3em] \textbullet~Services: spares, training, support \ssrc{F03, p.~1}}
 \end{tikzpicture}}
 \end{center}
-{\footnotesize Source: authors, based on \cite{osterwalder2010bmg} and the sources in Appendix~\ref{app:evidence}.\par}
+{\footnotesize Source: authors, based on \textcite{osterwalder2010bmg}. Blue tags are source IDs from
+Appendix~\ref{app:evidence}; items without a tag are the authors' interpretation.
+\conn{1}\,\conn{2}\,\conn{3} mark the three connections discussed in Section~\ref{sec:bmc}.\par}
