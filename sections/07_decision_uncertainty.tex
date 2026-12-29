@@ -44,18 +44,21 @@ FCF = EBITDA $-$ tax on EBIT $-$ $\Delta$WC $-$ CapEx + terminal value. Discount
 
 \paragraph{Main assumptions.}
 \begin{itemize}
-  \item \textbf{Net price \texteuro{}\,60\,m and unit cost \texteuro{}\,48\,m} per aircraft
-        (contribution 20\,\%) \assump{P03, P04}. The price is anchored on Cirium's market value
-        of a new A321neo, about US\$62\,m \src{F11}{web}, plus a premium for range, minus
-        discounts. It is the least supported assumption and is tested below.
-  \item \textbf{Fixed costs \texteuro{}\,80\,m per year} \assump{P04}. Full-rate EBITDA margin
-        is 14.4\,\%, against a commercial-segment EBIT Adjusted margin of 10.4\,\% \src{F03}{p.~6}.
-  \item \textbf{Working capital 5\,\% of next-year revenue} \assump{P06}, net of pre-delivery
-        payments. Tested at 15\,\% and 25\,\%.
-  \item \textbf{Five-year horizon with terminal value at book value} \assump{P01}. The brief
-        asks for 3-5 years; the asset lasts 10, so the horizon is tested below.
-  \item \textbf{Discount rate 9\,\%} \assump{P07}: an assumed nominal cost of capital for a
-        large industrial group with US-dollar revenue. It is not sourced and is tested at 7-11\,\%.
+  \item \textbf{Net price \texteuro{}\,58.0\,m per aircraft} \assump{P03}: average realised
+        revenue per delivery (\texteuro{}\,46,016\,m / 793 units, net of rebates)
+        \src{F02}{p.~21}, \src{F04}{p.~13}. Because this mix includes wide-bodies, it is tested at
+        $\pm$20\,\% below.
+  \item \textbf{EBITDA margin 10.4\,\%} \assump{P04}: commercial-segment EBIT Adjusted margin
+        \src{F03}{p.~6}, used as a conservative proxy. Tested at 8.3--12.5\,\%.
+  \item \textbf{Working capital 0\,\% of revenue} \assump{P06}: group contract liabilities
+        exceed inventories \src{F02}{pp.~5--6}, floored at 0\,\% rather than assuming a cash
+        inflow. Stress-tested at 10\,\%.
+  \item \textbf{Five-year horizon with \texteuro{}\,0 salvage value} \assump{P10, P11}: matches
+        Airbus's 5-year depreciation life for jigs and tools \src{F02}{p.~31}; value beyond Y5 is
+        ignored (conservative).
+  \item \textbf{Discount rate 10.0\,\%} \assump{P07}: Damodaran's EUR Aerospace/Defense cost of
+        capital (9.0\,\%, Jan~2026) \src{F07}{web} plus about 1\,p.p. for single-project risk;
+        tested at 8--12\,\%.
 \end{itemize}
 
 \paragraph{Case B.} If engines are not secured, each extra \Product{} replaces an A321neo.
