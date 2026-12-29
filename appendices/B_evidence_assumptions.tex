@@ -1,35 +1,88 @@
 \clearpage
 \section{Evidence and assumptions}\label{app:evidence}
-% Type: F = fact from a source; P = assumption (illustrative).
+% Table 1 = facts (F), same IDs as tab 1_Sources of the spreadsheet.
+% Table 2 = assumptions (P), same IDs and values as tab 4_Assumptions; scenarios from tab 7_Scenarios.
 
-{\small
-\begin{xltabular}{\textwidth}{l c L L c}
+\subsection{Evidence: disclosed or published facts}
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{7.6cm} >{\raggedright\arraybackslash}X@{}}
 \toprule
-\textbf{ID} & \textbf{Type} & \textbf{Claim / value} & \textbf{Source (page) or justification} & \textbf{Confidence} \\
+\textbf{ID} & \textbf{What it supports} & \textbf{Source (page)} \\
 \midrule
 \endhead
-F01 & F & Statements of cash flows and financial position, \FY{} vs \FYprev{} & \Company{}, FY2025 Financial Statements (audited) \verify{pages} & - \\
-F02 & F & Revenue, EBIT, net income, FCF, net cash, deliveries, backlog, adjustments, rate targets, tariffs & \Company{}, FY2025 results press release, 19 Feb 2026, pp.~1-8 & - \\
-F03 & F & \Product{} certification (EASA Jul 2024 CFM; Feb 2025 P\&W); range $\sim$4,700\,nm & Airbus, A321XLR certification page & - \\
-F04 & F & First delivery to Iberia, 30 Oct 2024 & AirlineGeeks (2024) & - \\
-F05 & F & 9M 2025 FCF b.c.f.\ \texteuro{}\,$-914$\,m due to inventory build-up & \Company{}, 9M 2025 results press release & - \\
-F06 & F & \Product{} firm backlog 461 (Sep 2025); A321neo market value $\sim$US\$62\,m; fit with premium vs low-cost models & Cirium Ascend Consultancy (2025) & - \\
-F07 & F & Entry into service moved from end-2023 to 2024 for rear-centre-tank certification & Reuters, via Euronews (2022) & - \\
-F08 & F & Boeing 737-10 certified 20 Oct 2026; range up to 3,100\,nm & Boeing (2026) & - \\
-F09 & F & Boeing 757: 1,050 built; production ended Oct 2004 & Key.aero & - \\
-F10 & F & A380: 251 delivered, last in Dec 2021 after Emirates cut 39 orders & FlightGlobal (2021) & - \\
-F11 & F & Airbus deliveries 566 in 2020 vs 863 in 2019 & \Company{}, FY2020 results press release & - \\
-F12 & F & State shareholders France and Germany $\sim$10.8\,\% each, Spain $\sim$4.1\,\% & Secondary sources \verify{Airbus URD} & - \\
-\midrule
-P01 & P & Outlay \texteuro{}\,900\,m; 10-year depreciation; terminal value at book value after 5 years & Order of magnitude of a new assembly cell \verify{compare with group CapEx, F01} & L \\
-P02 & P & +24 units/yr at full rate (12 in Y1), with engines secured & 2 aircraft/month on top of the rate 70-75 plan (F02) & M \\
-P03 & P & Net price \texteuro{}\,60\,m per aircraft & A321neo value $\sim$US\$62\,m (F06) plus range premium, minus discounts & L \\
-P04 & P & Unit cost \texteuro{}\,48\,m (20\,\% contribution); fixed costs \texteuro{}\,80\,m/yr & 14.4\,\% EBITDA margin vs 10.4\,\% segment EBIT Adj.\ margin (F02) & L \\
-P05 & P & Tax rate 25\,\%; losses offset within the group & Approx.\ statutory rates in main countries & M \\
-P06 & P & Working capital 5\,\% of next-year revenue, net of pre-delivery payments & Tested at 15\,\% and 25\,\% & L \\
-P07 & P & Discount rate 9\,\% nominal & Assumed cost of capital; tested at 7-11\,\% & M \\
-P08 & P & Half of unit cost in USD (for the dollar test) & Engines and many parts priced in USD & L \\
-P09 & P & Case B premium over A321neo: \texteuro{}\,8\,m price, \texteuro{}\,4\,m cost & Illustrative; not disclosed & L \\
 \bottomrule
+\endfoot
+F01 & Official annual report 2025 (ESEF package): Report of the Board of Directors and financial statements & \Company{}, FY2025 ESEF annual report package (not paginated; page references use F02) \\
+F02 & Consolidated income statement, statement of financial position, statement of cash flows, segment note, tax note, equipment note; net cash; equity; \FY{} vs \FYprev{} & \Company{}, FY2025 Financial Statements (audited), pp.~3, 5--7, 21--23, 26, 28, 31, 53--54 (printed page numbers) \\
+F03 & Deliveries by family (607 A320 Family), EBIT Adjusted, A320 rate plan, free cash flow, segment EBIT Adjusted, tariffs & \Company{}, FY2025 results press release, 19 Feb 2026, pp.~1--3, 5--6 (PDF page numbers) \\
+F04 & Deliveries (793), net orders (889), order backlog (8,754); \Product{} in service with six operators & \Company{}, Annual Review 2025, p.~13 \\
+F05 & Comparator year \FYprev{} (comparative columns are taken from F02) & \Company{}, Annual Report 2024 \\
+F06 & Deliveries, net orders and backlog (cross-check of F04) & \Company{}, FY2025 results presentation, 19 Feb 2026, pp.~4--5, 11 \\
+F07 & Industry cost of capital: aerospace and defence, Europe & Damodaran (NYU Stern), \emph{Cost of Capital by Industry -- Europe}, 2026 \\
+F08 & \Product{} certification (EASA Jul 2024 CFM; Feb 2025 P\&W); range $\sim$4,700\,nm & Airbus, A321XLR certification page \\
+F09 & First delivery to Iberia, 30 Oct 2024 & AirlineGeeks (2024) \\
+F10 & 9M 2025 FCF before customer financing EUR\,$-914$\,m due to inventory build-up & \Company{}, 9M 2025 results press release \\
+F11 & \Product{} firm backlog 461 (Sep 2025); A321neo market value $\sim$US\$62\,m; fit with premium vs low-cost models & Cirium Ascend Consultancy (2025) \\
+F12 & Entry into service moved from end-2023 to 2024 for rear-centre-tank certification & Reuters, via Euronews (2022) \\
+F13 & Boeing 737-10 certified 20 Oct 2026; range up to 3,100\,nm & Boeing (2026) \\
+F14 & Boeing 757: 1,050 built; production ended Oct 2004 & Key.aero \\
+F15 & A380: 251 delivered, last in Dec 2021 after Emirates cut 39 orders & FlightGlobal (2021) \\
+F16 & Airbus deliveries 566 in 2020 vs 863 in 2019 & \Company{}, FY2020 results press release \\
+F17 & State holdings via SOGEPA (France), GZBV (Germany) and SEPI (Spain), at 30 September 2026: France $X$\,\%, Germany $Y$\,\%, Spain $Z$\,\% [read from the chart] & Airbus SE, \emph{Share price \& information}, shareholding structure (9M 2026 chart), accessed 27 Dec 2026 \\
 \end{xltabular}
 }
+
+\clearpage
+\subsection{Assumptions: illustrative, not disclosed by \Company{}}
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.3cm} r >{\raggedleft\arraybackslash}p{2.35cm} L c@{}}
+\toprule
+\textbf{ID} & \textbf{Assumption} & \textbf{Base} & \textbf{Pess. / Opt.} & \textbf{Basis for the base value} & \textbf{Conf.} \\
+\midrule
+\endhead
+P01 & Outlay at Y0 (\Currency{}) & 113.8 & 130.8 / 102.4 & Accounts: equipment per annual delivery (7,517 / 793) $\times$ 12 units [F02, p.~31; F04] & M \\
+\textbf{P02}$^{\dagger}$ & Extra units per year at full rate & 12 & 9 / 14 & Judgement: about one more aircraft a month, 2\,\% of A320 Family deliveries [F03, p.~1] & L \\
+P03 & Net price per unit (\Currency{}) & 58.0 & 55.1 / 58.0 & Accounts: aircraft sales / deliveries (46,016 / 793), net of discounts [F02, p.~21; F04] & M \\
+\textbf{P04}$^{\dagger}$ & EBITDA margin & 10.4\,\% & 8.3\,\% / 14.0\,\% & Accounts: segment EBIT Adjusted margin (5,470 / 52,577) as a conservative proxy [F03, p.~6] & L \\
+P05 & Tax rate & 21.9\,\% & 30.0\,\% / 21.9\,\% & Accounts: group effective rate (1,390 / 6,350) [F02, pp.~3, 26] & H \\
+P06 & Working capital (\% of revenue) & 0\,\% & 0\,\% / 0\,\% & Accounts: contract liabilities exceed inventories [F02, pp.~5-6]; also tested at 10\,\% & M \\
+P07 & Discount rate & 10.0\,\% & 13.0\,\% / 9.0\,\% & External: 9.0\,\% sector cost of capital [F07] plus about 1 p.p.\ for project risk & M \\
+P08 & Ramp-up in Y1 & 50\,\% & 25\,\% / 75\,\% & Judgement: A320 Family needs about two years to reach rate 70-75 [F03, p.~2] & L \\
+P09 & Ramp-up in Y2 & 100\,\% & 75\,\% / 100\,\% & Judgement: full rate from the second year & L \\
+P10 & Useful life (years) & 5 & 5 / 5 & Accounts: jigs and tools depreciated over 5 years [F02, p.~31] & H \\
+P11 & Salvage value at Y5 & 0 & 0 / 0 & Model convention: fully depreciated & M \\
+\midrule
+P12 & Phase 1 share of capacity & 50\,\% & - & Judgement: 6 of the 12 aircraft a year first & M \\
+P13 & Staging cost premium & 10\,\% & - & Judgement: two mobilisations; no public data & L \\
+P14 & Learning milestone & end of Y2 & - & Model convention: phase 2 is built only if the milestone is met & H \\
+P15 & Confidence in demand needed for full commitment & 46.2\,\% & - & Computed, not assumed: point at which full and staged commitment are equal & M \\
+P16 & Units per year if demand is not confirmed & 6 & - & Judgement: only phase 1 volume is sold (P02 $\times$ P12) & L \\
+\bottomrule
+\end{xltabular}
+\par\smallskip\raggedright
+$^{\dagger}$ Critical assumption tested in the Discovery-Driven Plan (tab \texttt{8\_DDP}).
+Conf.\ = confidence: H high, M medium, L low. Source tags are the report IDs of the table above.
+Pessimistic and optimistic values are justified one by one in tab \texttt{7\_Scenarios}; P12-P16 apply only to the staged
+option (tab \texttt{5b\_Staged}).\par
+}
+
+
+
+
+%P01 & P & Initial outlay \texteuro{}\,113.75\,m for the extra capacity (equipment and tooling only, no new building) & Airbus's own asset intensity: technical equipment and machinery net book value per annual delivery (7,517 / 793 $\approx$ \texteuro{}\,9.5\,m) $\times$ 12 aircraft [F02, p.\,31; F04, p.\,13] & M \\
+%P02 & P & 12 additional \Product{} deliveries a year at full rate (about one a month) & 2\,\% of the 607 A320 Family deliveries and 12.5\,\% of annual backlog growth (net orders minus deliveries = 96); the \Product{} share of demand is not disclosed [F04, p.\,13; F03, p.\,1] & L \\
+%P03 & P & Net price \texteuro{}\,58.03\,m per aircraft (after discounts) & Segment aircraft sales (goods at a point in time) divided by deliveries; IFRS~15 revenue is net of rebates; the mix includes A350 and A330, so the \Product{} price may differ [F02, p.\,21; F04, p.\,13] & M \\
+%P04 & P & Incremental EBITDA margin 10.4\,\% of revenue (proxy) & Segment EBIT Adjusted margin used as a conservative proxy: it already deducts D\&A, R\&D and overheads, and the model deducts the new depreciation again. Risk: an \Product{} may displace an A321neo, so the true margin could be lower [F03, p.\,6; F02, p.\,21] & L \\
+%P05 & P & Tax rate 21.9\,\% & Group effective tax rate 2025; alternative: German statutory rate of 30\,\% if production is booked in Hamburg [F02, pp.\,3, 25--26] & H \\
+%P06 & P & Net working capital 0\,\% of revenue & Contract liabilities (\texteuro{}\,58,596\,m) exceed inventories (\texteuro{}\,41,676\,m), so customers pre-finance production; floored at 0. Holds at group level, not proven for one aircraft type; tested at 10\,\% [F02, pp.\,5--6] & M \\
+%P07 & P & Discount rate 10\,\% & Not computable from the statements. Damodaran: cost of capital 9.0\,\% (EUR) for European aerospace and defence, rounded up by about 1~p.p.\ for the risk of a single project; tested at 8--12\,\% [F07] & M \\
+%P08 & P & Ramp-up in year~1: 50\,\% of full rate & A320 Family moves from about 51 aircraft a month (607 / 12) to rate 70--75 by end-2027, a ramp of about two years, which Airbus links to engine supply [F03, p.\,2] & L \\
+%P09 & P & Ramp-up in year~2: 100\,\% of full rate (years 3--5: 100\,\%) & Same anchor as P08 [F03, p.\,2] & L \\
+%P10 & P & Useful life of the investment 5 years (straight-line depreciation) & Airbus depreciates jigs and tools over 5 years [F02, p.\,31] & H \\
+%P11 & P & Salvage / terminal value at end of year~5: \texteuro{}\,0 & Net book value after 5 years; the equipment is fully depreciated (model convention) & M \\
+%P12 & P & Phase 1 builds 50\,\% of the extra capacity (6 of 12 aircraft a year) & Judgement on the staging design: one additional station and tooling set first & M \\
+%P13 & P & Staging cost premium 10\,\% of P01 & Splitting the investment loses scale (two mobilisations, re-qualification of tooling); judgement, no public data & L \\
+%P14 & P & Learning milestone and phase 2 investment at the end of year~2 & Model convention, aligned with the rate-75 target for end-2027 [F03, p.\,2] & H \\
+%P15 & P & Minimum confidence in extra demand needed to justify full commitment: 46.2\,\% (computed) & Reverse planning, computed in tab \texttt{5b\_Staged}; no probability is assumed because demand is uncertain, not measurable & M \\
+%P16 & P & Units sold if demand is not confirmed: 6 a year & Weak-demand case: only the phase 1 volume finds buyers (P02 $\times$ P12) & L \\
+

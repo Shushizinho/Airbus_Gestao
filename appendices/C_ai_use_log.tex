@@ -1,15 +1,34 @@
 \clearpage
 \section{AI-use log}\label{app:ailog}
-% 3-5 CONSEQUENTIAL interactions, filled in by the group. No full transcripts.
+% 3-5 CONSEQUENTIAL interactions. No full transcripts. Working log: spreadsheet tab 9_AI_Log.
+LLM output was not used as evidence. The table records the interactions that changed the analysis.
 
-{\small
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{1.8cm} L L L}
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.65cm} >{\raggedright\arraybackslash}p{1.35cm} L L L@{}}
 \toprule
-\textbf{Date} & \textbf{Tool} & \textbf{Prompt (summary)} & \textbf{How the output was used} & \textbf{How it was verified / revised} \\
+\textbf{Date} & \textbf{Tool (user)} & \textbf{Prompt (summary)} & \textbf{How the output was used} & \textbf{How it was verified / revised} \\
 \midrule
-\tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-\tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-\tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+\endhead
+2026-11-23 & ChatGPT (Ana) & Background research on the \Product{} and its market. &
+To complement what we had already read and to see the topic from a wider angle. &
+The information was checked against Airbus documents and other sources before being used. \\
+2026-11-27 & Claude (Pedro) & Look for more and better sources, starting with the Airbus annual review. &
+The tool could not open the document (automated download blocked), so its output was not used. The PDFs were downloaded by hand. &
+Spreadsheet values were checked against the downloaded PDFs. \\
+2026-12-13 & Claude (Clarisse) & Check the spreadsheet values against the source PDFs. &
+A formula error in \texttt{2\_Financial\_Data} was fixed and some source references were corrected. &
+Each correction was checked against the PDFs before it was accepted. \\
+2026-12-13 & Claude (Ana) & After deciding to compare a staged commitment with full commitment at Y0, asked for help to build the calculations (\texttt{5b\_Staged}) and for a view on the approach. &
+The tool helped set up the formulas for the four cases (full or staged, demand confirmed or not). &
+Revised: a first version averaged the cases with an assumed 50\,\% probability. It was removed, because the course treats
+this uncertainty as not measurable, and replaced by the computed 46.2\,\% threshold (P15). \\
+2026-12-20 & Claude (Ana) & After choosing the two critical assumptions for the Discovery-Driven Plan, asked for an opinion on the
+choice and whether there were better candidates. &
+To gain other perspectives and compare the choice with the other candidates (P03, P08, P15, P16). &
+The decision was ours: P02 (volume) and P04 (margin). The reasons for not choosing the others are in \texttt{8\_DDP}. \\
+2026-12-28 & Claude (Ana) & Split the column that justifies the pessimistic and optimistic values in \texttt{7\_Scenarios} into two. &
+The justifications were split into two columns and labelled as data, course reference or judgement. The scenario values did not change. &
+We reviewed and improved the text of both columns. The NPVs of the three scenarios were checked after the split and were unchanged ($-26.7$, 93.9 and 239.7 \Currency{}). \\
 \bottomrule
-\end{tabularx}
+\end{xltabular}
 }
