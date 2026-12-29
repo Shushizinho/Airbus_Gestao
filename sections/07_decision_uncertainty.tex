@@ -25,38 +25,40 @@ and were not disclosed by \Company{}.
 \toprule
  & \textbf{Y0} & \textbf{Y1} & \textbf{Y2} & \textbf{Y3} & \textbf{Y4} & \textbf{Y5} \\
 \midrule
-Initial outlay            & $-900.0$ &  &  &  &  &  \\
-Incremental units         &  & 12 & 24 & 24 & 24 & 24 \\
-Incremental revenue       &  & 720.0 & 1,440.0 & 1,440.0 & 1,440.0 & 1,440.0 \\
-Incremental EBITDA        &  & 64.0 & 208.0 & 208.0 & 208.0 & 208.0 \\
-Depreciation (10 years)   &  & $-90.0$ & $-90.0$ & $-90.0$ & $-90.0$ & $-90.0$ \\
-Tax on EBIT (25\,\%)      &  & 6.5 & $-29.5$ & $-29.5$ & $-29.5$ & $-29.5$ \\
-Change in working capital & $-36.0$ & $-36.0$ & 0.0 & 0.0 & 0.0 & 72.0 \\
-Terminal value (book value) &  &  &  &  &  & 450.0 \\
+Initial outlay            & $-113.8$ &  &  &  &  &  \\
+Incremental units         &  & 6 & 12 & 12 & 12 & 12 \\
+Incremental revenue       &  & 348.2 & 696.3 & 696.3 & 696.3 & 696.3 \\
+Incremental EBITDA        &  & 36.2 & 72.4 & 72.4 & 72.4 & 72.4 \\
+Depreciation (5 years)    &  & $-22.8$ & $-22.8$ & $-22.8$ & $-22.8$ & $-22.8$ \\
+Tax on EBIT (21.9\,\%)    &  & $-2.9$ & $-10.9$ & $-10.9$ & $-10.9$ & $-10.9$ \\
+Change in working capital & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+Terminal value (book value) &  &  &  &  &  & 0.0 \\
 \midrule
-\textbf{Free cash flow}   & $\mathbf{-936.0}$ & \textbf{34.5} & \textbf{178.5} & \textbf{178.5} & \textbf{178.5} & \textbf{700.5} \\
+\textbf{Free cash flow}   & $\mathbf{-113.8}$ & \textbf{33.3} & \textbf{61.6} & \textbf{61.6} & \textbf{61.6} & \textbf{61.6} \\
 \bottomrule
 \end{tabular}
 \par\smallskip
-FCF = EBITDA $-$ tax on EBIT $-$ $\Delta$WC $-$ CapEx + terminal value. Discount rate 9\,\% \assump{P07}.
-The Y1 tax saving assumes the loss is offset against group profits. \quad
-\textbf{NPV: $-34.5$ \Currency{}}; IRR $\approx$ 8.0\,\%.
+FCF = EBITDA $-$ tax on EBIT $-$ $\Delta$WC $-$ CapEx + terminal value. Discount rate 10\,\% \assump{P07}. \quad
+\textbf{NPV: 93.9 \Currency{}}; IRR $\approx$ 35.9\,\%.
 \end{table}
 
 \paragraph{Main assumptions.}
 \begin{itemize}
-  \item \textbf{Net price \texteuro{}\,60\,m and unit cost \texteuro{}\,48\,m} per aircraft
-        (contribution 20\,\%) \assump{P03, P04}. The price is anchored on Cirium's market value
-        of a new A321neo, about US\$62\,m \src{F06}{web}, plus a premium for range, minus
-        discounts. It is the least supported assumption and is tested below.
-  \item \textbf{Fixed costs \texteuro{}\,80\,m per year} \assump{P04}. Full-rate EBITDA margin
-        is 14.4\,\%, against a commercial-segment EBIT Adjusted margin of 10.4\,\% \src{F02}{p.~6}.
-  \item \textbf{Working capital 5\,\% of next-year revenue} \assump{P06}, net of pre-delivery
-        payments. Tested at 15\,\% and 25\,\%.
-  \item \textbf{Five-year horizon with terminal value at book value} \assump{P01}. The brief
-        asks for 3-5 years; the asset lasts 10, so the horizon is tested below.
-  \item \textbf{Discount rate 9\,\%} \assump{P07}: an assumed nominal cost of capital for a
-        large industrial group with US-dollar revenue. It is not sourced and is tested at 7-11\,\%.
+  \item \textbf{Net price \texteuro{}\,58.0\,m per aircraft} \assump{P03}: average realised
+        revenue per delivery (\texteuro{}\,46,016\,m / 793 units, net of rebates)
+        \src{F02}{p.~21}, \src{F04}{p.~13}. Because this mix includes wide-bodies, it is tested at
+        $\pm$20\,\% below.
+  \item \textbf{EBITDA margin 10.4\,\%} \assump{P04}: commercial-segment EBIT Adjusted margin
+        \src{F03}{p.~6}, used as a conservative proxy. Tested at 8.3--12.5\,\%.
+  \item \textbf{Working capital 0\,\% of revenue} \assump{P06}: group contract liabilities
+        exceed inventories \src{F02}{pp.~5--6}, floored at 0\,\% rather than assuming a cash
+        inflow. Stress-tested at 10\,\%.
+  \item \textbf{Five-year horizon with \texteuro{}\,0 salvage value} \assump{P10, P11}: matches
+        Airbus's 5-year depreciation life for jigs and tools \src{F02}{p.~31}; value beyond Y5 is
+        ignored (conservative).
+  \item \textbf{Discount rate 10.0\,\%} \assump{P07}: Damodaran's EUR Aerospace/Defense cost of
+        capital (9.0\,\%, Jan~2026) \src{F07}{web} plus about 1\,p.p. for single-project risk;
+        tested at 8--12\,\%.
 \end{itemize}
 
 \paragraph{Case B.} If engines are not secured, each extra \Product{} replaces an A321neo.
@@ -73,8 +75,8 @@ $-$\texteuro{}\,509\,m}. The project only makes sense in Case A.
 \toprule
 \textbf{Assumption} & \textbf{$-20\,\%$} & \textbf{$-10\,\%$} & \textbf{Base} & \textbf{$+10\,\%$} & \textbf{$+20\,\%$} \\
 \midrule
-Units per year at full rate (24) \assump{P02} & $-178$ & $-106$ & $-35$ & 37 & 109 \\
-Net price per unit (\texteuro{}\,60\,m), unit cost fixed \assump{P03} & $-771$ & $-403$ & $-35$ & 334 & 702 \\
+Units per year at full rate (12) \assump{P02} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
+Net price per unit (\texteuro{}\,58.0\,m), EBITDA margin fixed \assump{P03} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -86,13 +88,13 @@ Net price per unit (\texteuro{}\,60\,m), unit cost fixed \assump{P03} & $-771$ &
 \toprule
 \textbf{Test} & \textbf{NPV} & \textbf{Break-even (NPV = 0)} \\
 \midrule
-Unit cost \texteuro{}\,46.8\,m / \texteuro{}\,49.2\,m ($\pm$2.5\,\%) & 40 / $-109$ & \texteuro{}\,47.4\,m per unit \\
-US dollar $-10\,\%$ (price $-10\,\%$, half of unit cost in USD) & $-255$ & - \\
-Working capital 15\,\% / 25\,\% of revenue & $-79$ / $-123$ & - \\
-Discount rate 7\,\% / 11\,\% & 33 / $-96$ & 8.0\,\% (IRR) \\
-Terminal value 0 / \texteuro{}\,225\,m (base 450) & $-254$ / $-144$ & - \\
-Horizon 7 / 10 years (10 years: no terminal value) & 17 / 108 & about 6 years \\
-Volume / price (from Table~\ref{tab:sens}) & - & 25.2 aircraft per year / \texteuro{}\,60.6\,m \\
+EBITDA margin 8.3\,\% / 12.5\,\% ($\pm$20\,\%) & 56.2 / 131.7 & 5.2\,\% \\
+Tax rate 30\,\% (German statutory rate) & 81.3 & - \\
+Working capital 10\,\% of revenue & 76.7 & - \\
+Discount rate 8\,\% / 12\,\% & 105.9 / 82.9 & 35.9\,\% (IRR) \\
+No output in Y1 (engine delay) & 68.2 & - \\
+Initial outlay (base \texteuro{}\,113.8\,m) & - & \texteuro{}\,226.4\,m \\
+Volume / price (from Table~\ref{tab:sens}) & - & 6.0 aircraft per year / \texteuro{}\,29.2\,m \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -108,8 +110,8 @@ engines are secured and the net price is protected, which is what the next step 
 Following \textcite{mcgrath1995ddp}, we start from the outcome required (NPV $\geq$ 0) and turn
 the break-even values into checkpoints, tested before the full outlay is committed. History
 supports this caution: the A380 was planned for far more units than the 251 finally delivered
-\src{F10}{web}, the 757 niche closed in 2004 \src{F09}{web}, and Airbus deliveries fell from
-863 to 566 in 2020 \src{F11}{web}. Backlogs can shrink.
+\src{F15}{web}, the 757 niche closed in 2004 \src{F14}{web}, and Airbus deliveries fell from
+863 to 566 in 2020 \src{F16}{web}. Backlogs can shrink.
 
 \begin{table}[htbp]
 \centering\small
@@ -118,18 +120,17 @@ supports this caution: the A380 was planned for far more units than the 251 fina
 \toprule
 \textbf{Assumption} & \textbf{Proposed test (time, cost)} & \textbf{Success / failure evidence} & \textbf{Next management step} \\
 \midrule
-Engines for 24+ extra \Product{} per year can be secured (Case A) \assump{P02} &
-Negotiate multi-year engine commitments with CFM and P\&W, preferring the less-constrained
-engine. 90 days; negligible cost &
-Success: signed commitments for $\geq$\,26 aircraft/yr for 3 years.
-Failure: below 24/yr &
-Success: release Stage~2. Failure: stop; supply the \Product{} from existing A321 lines \\
-Customers pay a net price $\geq$\,\texteuro{}\,62\,m for \emph{additional} aircraft \assump{P03} &
-Offer slots from the new capacity to 3-5 airlines and lessors, with a deposit. 90-180 days;
-Stage~1 cost &
-Success: firm orders for $\geq$\,26 aircraft/yr at $\geq$\,\texteuro{}\,62\,m, not converted
-from other A321 orders. Failure: below \texteuro{}\,60\,m or mostly conversions &
-Success: release Stage~2. Between the thresholds: extend one quarter, no capex release \\
+Airbus can sell about 12 more \Product{} a year \assump{P02} &
+Offer the new delivery slots to airlines and lessors and ask for firm orders with a deposit; conversions
+from the A321neo do not count. Until the end of Y2, during phase~1 &
+Success: commitments for about 12 extra aircraft/yr for Y3-Y5.
+Failure: below 6/yr, or mostly conversions &
+Success: build phase~2. Failure: keep only the phase~1 capacity \\
+Each extra \Product{} earns about the average segment margin, around 10\,\% \assump{P04} &
+Track the real cost of the first phase~1 aircraft and compare it with the price paid. Until the end of Y2,
+during phase~1 &
+Success: margin of about 10\,\% or more. Failure: below about 5\,\%, or cost overruns that keep growing &
+Success: build phase~2. Failure: no further investment; first cut costs or raise prices \\
 \bottomrule
 \end{tabularx}
 \end{table}
