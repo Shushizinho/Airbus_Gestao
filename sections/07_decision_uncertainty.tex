@@ -1,26 +1,29 @@
 \section{Focused decision and uncertainty}\label{sec:decision}
 
+
 \subsection{The decision}
-\Assumption We appraise an \emph{illustrative} decision: investing about \texteuro{}\,900\,m
-in additional \Product{}-dedicated capacity (an extra assembly and equipment cell for the
-long-range fuel system and cabin), adding 24 \Product{} deliveries per year from Year~2 and 12
-in the ramp-up Year~1. Because engines are the binding constraint
-(Section~\ref{sec:strategy}), we appraise two cases:
-\textbf{Case A}, engines for the extra aircraft are secured, so the aircraft are genuinely
-additional; and \textbf{Case B}, engines are not secured, so each extra \Product{} only replaces
-an A321neo and the gain is the premium between the two.
+\Assumption We appraise an \emph{illustrative} decision: should \Company{} invest about
+\texteuro{}\,114\,m in additional \Product{}-dedicated capacity (extra tooling and equipment,
+not new buildings), adding 12 \Product{} deliveries a year (about one a month, 2\,\% of the 607
+A320 Family deliveries) after a ramp-up in year~1? The investment is sized on Airbus's own
+asset intensity \assump{P01, P02}. Two ways of committing the capital are compared:
+\textbf{full commitment}, paying everything at Y0; and \textbf{staged commitment}, paying half at
+Y0 (phase~1) and the second half at the end of year~2 (phase~2), only if a learning milestone is
+met \assump{P12--P14}. Sections~\ref{sec:strategy}--\ref{sec:bmc} show why this choice matters:
+engine supply, demand for the niche and the margin of the \Product{} are not verifiable from
+public data.
 
 \subsection{Incremental cash-flow appraisal}
 
 \begin{illustrative}
 The cash flows below are constructed for teaching purposes from the assumptions
-in Appendix~\ref{app:evidence} (IDs P01-P09). They are not management forecasts
+in Appendix~\ref{app:evidence} (IDs P01--P16). They are not management forecasts
 and were not disclosed by \Company{}.
 \end{illustrative}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering\small
-\caption{Illustrative incremental free cash flow, Case A (\Currency{}; tab \texttt{5\_Project\_CF})}\label{tab:cf}
+\caption{Illustrative incremental free cash flow, full commitment (\Currency{}; tab \texttt{5\_Project\_CF})}\label{tab:cf}
 \begin{tabular}{l r r r r r r}
 \toprule
  & \textbf{Y0} & \textbf{Y1} & \textbf{Y2} & \textbf{Y3} & \textbf{Y4} & \textbf{Y5} \\
@@ -44,76 +47,160 @@ FCF = EBITDA $-$ tax on EBIT $-$ $\Delta$WC $-$ CapEx + terminal value. Discount
 
 \paragraph{Main assumptions.}
 \begin{itemize}
+  \item \textbf{Investment: \texteuro{}\,113.8\,m in total} \assump{P01}: technical equipment and
+      machinery net book value per annual delivery (\texteuro{}\,7,517\,m / 793 $\approx$
+      \texteuro{}\,9.5\,m) times 12 aircraft \src{F02}{p.~31}. Under full commitment it is paid
+      at Y0; under staged commitment half is paid at Y0 and half at the end of year~2, with a
+      10\,\% premium for the two mobilisations (total \texteuro{}\,125.1\,m)
+      \assump{P12, P13, P14}. It is a proxy based on depreciated assets and may understate the
+      cost of new capacity; it is tested below.
+  \item \textbf{Volume 12 aircraft a year, 50\,\% in year~1} \assump{P02, P08, P09}: about one
+        extra aircraft a month, anchored on 12.5\,\% of annual backlog growth and on the ramp
+        to rate 70--75 by end-2027 \src{F04}{p.~13}, \src{F03}{p.~2}. The \Product{} share of
+        demand is not disclosed.
   \item \textbf{Net price \texteuro{}\,58.0\,m per aircraft} \assump{P03}: average realised
         revenue per delivery (\texteuro{}\,46,016\,m / 793 units, net of rebates)
         \src{F02}{p.~21}, \src{F04}{p.~13}. Because this mix includes wide-bodies, it is tested at
-        $\pm$20\,\% below.
+        $\pm$20\,\%.
   \item \textbf{EBITDA margin 10.4\,\%} \assump{P04}: commercial-segment EBIT Adjusted margin
-        \src{F03}{p.~6}, used as a conservative proxy. Tested at 8.3--12.5\,\%.
+        \src{F03}{p.~6}, used as a proxy. It already deducts depreciation and the model deducts
+        the new depreciation again, which is conservative; the risk is that an extra \Product{}
+        displaces an A321neo and earns less. Tested at 8.3--12.5\,\%.
   \item \textbf{Working capital 0\,\% of revenue} \assump{P06}: group contract liabilities
-        exceed inventories \src{F02}{pp.~5--6}, floored at 0\,\% rather than assuming a cash
-        inflow. Stress-tested at 10\,\%.
-  \item \textbf{Five-year horizon with \texteuro{}\,0 salvage value} \assump{P10, P11}: matches
+        exceed inventories \src{F02}{pp.~5--6}, floored at 0\,\%. This holds for the group, not
+        for one aircraft type, and the cushion is shrinking (Section~\ref{sec:financial}), so it
+        is stress-tested at 10\,\%.
+  \item \textbf{Five-year horizon, \texteuro{}\,0 salvage value} \assump{P10, P11}: matches
         Airbus's 5-year depreciation life for jigs and tools \src{F02}{p.~31}; value beyond Y5 is
         ignored (conservative).
-  \item \textbf{Discount rate 10.0\,\%} \assump{P07}: Damodaran's EUR Aerospace/Defense cost of
-        capital (9.0\,\%, Jan~2026) \src{F07}{web} plus about 1\,p.p. for single-project risk;
+  \item \textbf{Discount rate 10\,\%} \assump{P07}: Damodaran's EUR Aerospace/Defense cost of
+        capital (9.0\,\%, Jan~2026) \src{F07}{web} plus about 1\,p.p.\ for single-project risk;
         tested at 8--12\,\%.
 \end{itemize}
 
-\paragraph{Case B.} If engines are not secured, each extra \Product{} replaces an A321neo.
-Assuming a premium of \texteuro{}\,8\,m in price and \texteuro{}\,4\,m in cost per aircraft
-\assump{P09}, the same \texteuro{}\,900\,m outlay gives an \textbf{NPV of about
-$-$\texteuro{}\,509\,m}. The project only makes sense in Case A.
+\Interpretation On these assumptions, committing all the capacity at once creates value: NPV
+\texteuro{}\,93.9\,m, IRR 35.9\,\%, and cumulative cash turns positive in year~3 (payback about 2.3
+years). At full rate the extra revenue is about \texteuro{}\,0.7\,bn, roughly 1\,\% of group revenue.
+Every driver, however, is a proxy for data Airbus does not publish; the next sections test how far
+this result can be trusted.
 
-\subsection{Sensitivity of the result}
+\subsection{Sensitivity and scenarios}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering\small
-\caption{Case A NPV sensitivity (\Currency{}; tab \texttt{6\_Sensitivity})}\label{tab:sens}
+\caption{NPV sensitivity, full commitment (\Currency{}; tab \texttt{6\_Sensitivity})}\label{tab:sens}
 \begin{tabular}{>{\raggedright\arraybackslash}p{5.6cm} r r r r r}
 \toprule
 \textbf{Assumption} & \textbf{$-20\,\%$} & \textbf{$-10\,\%$} & \textbf{Base} & \textbf{$+10\,\%$} & \textbf{$+20\,\%$} \\
 \midrule
 Units per year at full rate (12) \assump{P02} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
-Net price per unit (\texteuro{}\,58.0\,m), EBITDA margin fixed \assump{P03} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
+Net price per unit (\texteuro{}\,58.0\,m) \assump{P03} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
+EBITDA margin (10.4\,\%) \assump{P04} & 56.2 & 75.0 & 93.9 & 112.8 & 131.7 \\
 \bottomrule
 \end{tabular}
+\par\smallskip\footnotesize
+The three rows coincide because the cash flow is linear in volume, price and margin (revenue
+times margin): a 10\,\% change in any of them moves NPV by about \texteuro{}\,18.9\,m.
 \end{table}
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering\small
-\caption{Other tests and break-even values, Case A (\Currency{})}\label{tab:sens2}
+\caption{Other tests and break-even values, full commitment (\Currency{})}\label{tab:sens2}
 \begin{tabularx}{\textwidth}{L r L}
 \toprule
 \textbf{Test} & \textbf{NPV} & \textbf{Break-even (NPV = 0)} \\
 \midrule
-EBITDA margin 8.3\,\% / 12.5\,\% ($\pm$20\,\%) & 56.2 / 131.7 & 5.2\,\% \\
-Tax rate 30\,\% (German statutory rate) & 81.3 & - \\
-Working capital 10\,\% of revenue & 76.7 & - \\
-Discount rate 8\,\% / 12\,\% & 105.9 / 82.9 & 35.9\,\% (IRR) \\
-No output in Y1 (engine delay) & 68.2 & - \\
-Initial outlay (base \texteuro{}\,113.8\,m) & - & \texteuro{}\,226.4\,m \\
-Volume / price (from Table~\ref{tab:sens}) & - & 6.0 aircraft per year / \texteuro{}\,29.2\,m \\
+Tax rate 30\,\% (German statutory rate) \assump{P05} & 81.3 & - \\
+Working capital 10\,\% of revenue \assump{P06} & 76.7 & - \\
+Discount rate 8\,\% / 12\,\% \assump{P07} & 105.9 / 82.9 & 35.9\,\% (IRR) \\
+No output in Y1 (engine delay) \assump{P08} & 68.2 & - \\
+Initial outlay (base \texteuro{}\,113.8\,m) \assump{P01} & - & \texteuro{}\,226.4\,m \\
+Volume / price / margin & - & 6.0 aircraft a year / \texteuro{}\,29.2\,m / 5.2\,\% \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-\Interpretation Three findings drive the decision. First, \emph{price and unit cost} dominate:
-because the margin per aircraft is thin, a 1\,\% change in price moves NPV by about
-\texteuro{}\,37\,m, and a weaker dollar alone makes the project clearly negative. Second, the
-negative base NPV is partly a \emph{horizon effect}: over the asset's 10-year life NPV is
-positive. Third, \emph{Case B} destroys value. The investment is therefore worth making only if
-engines are secured and the net price is protected, which is what the next step tests.
+\begin{table}[H]
+\centering\small
+\caption{Combined scenarios, full commitment (\Currency{}; tab \texttt{7\_Scenarios})}\label{tab:scen}
+\begin{tabular}{l r r r}
+\toprule
+ & \textbf{Pessimistic} & \textbf{Base} & \textbf{Optimistic} \\
+\midrule
+Initial outlay \assump{P01} & 130.8 & 113.8 & 102.4 \\
+Units per year at full rate \assump{P02} & 9 & 12 & 14 \\
+Net price per unit \assump{P03} & 55.1 & 58.0 & 58.0 \\
+EBITDA margin \assump{P04} & 8.3\,\% & 10.4\,\% & 14.0\,\% \\
+Tax rate \assump{P05} & 30.0\,\% & 21.9\,\% & 21.9\,\% \\
+Discount rate \assump{P07} & 13\,\% & 10\,\% & 9\,\% \\
+Output in Y1 (\% of full rate) \assump{P08} & 25\,\% & 50\,\% & 75\,\% \\
+\midrule
+\textbf{NPV} & $\mathbf{-26.7}$ & \textbf{93.9} & \textbf{239.7} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize
+Values are judgements anchored on Airbus data (tab \texttt{7\_Scenarios}); no probabilities are assigned.
+\end{table}
+
+\Interpretation Three findings drive the decision. First, the financial case is \emph{robust to
+any single assumption}: NPV turns negative only if volume, price or margin fall by about half, or
+if the investment doubles, and volume, price and margin are equally sensitive
+(Table~\ref{tab:sens}). Second, the robustness is \emph{conditional}: when several assumptions
+worsen together, as they would if demand is weak (more conversions, larger discounts, lower margin,
+slower ramp-up), full commitment destroys value (NPV $-$\texteuro{}\,26.7\,m,
+Table~\ref{tab:scen}), and the range from pessimistic to optimistic is wide. Third, the three
+assumptions that matter most, volume, margin and the investment itself, rest on proxies that the
+accounts cannot verify. The financial result is therefore not enough to justify committing all the
+capital now.
+
+\subsection{Staging the commitment}
+
+\begin{table}[H]
+\centering\small
+\caption{Full versus staged commitment (\Currency{}; tab \texttt{5b\_Staged})}\label{tab:staged}
+\begin{tabular}{>{\raggedright\arraybackslash}p{6.4cm} r r}
+\toprule
+ & \textbf{Full commitment} & \textbf{Staged} \\
+\midrule
+Capital committed at Y0 & 113.8 & 62.6 \\
+Total capex if demand is confirmed & 113.8 & 125.1 \\
+Extra deliveries Y1--Y5 if demand is confirmed (units) & 54 & 42 \\
+NPV if demand is confirmed (12 aircraft a year) & 93.9 & 59.2 \\
+NPV if demand is not confirmed (6 aircraft a year) \assump{P16} & 12.4 & 42.2 \\
+Year in which cumulative cash turns positive (demand confirmed) & Y3 & Y4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Interpretation Staging halves the capital at risk before demand is tested and, if demand is weak,
+improves NPV by \texteuro{}\,29.8\,m (from 12.4 to 42.2). Its cost is \texteuro{}\,11.4\,m more capex
+in total (a 10\,\% premium for two mobilisations \assump{P13}) and \texteuro{}\,34.7\,m of NPV if
+demand is confirmed, because 12 aircraft fewer are delivered in Y1--Y5. We do not estimate a
+probability of strong demand, because demand for the \Product{} is uncertain, not measurable.
+Instead we use reverse planning: full commitment is better only if
+$p \times 34.7 > (1-p) \times 29.8$, that is, if management is more than
+\textbf{46.2\,\%} confident that the extra demand is real \assump{P15}.
+
+\Judgement No \Product{}-specific evidence supports that level of confidence today: Airbus does
+not report \Product{} orders, and part of them may be conversions (Section~\ref{sec:commercialisation}).
+Staging is therefore the better choice.
 
 \subsection{Uncertainty and learning (Discovery-Driven Planning)}
 Following \textcite{mcgrath1995ddp}, we start from the outcome required (NPV $\geq$ 0) and turn
-the break-even values into checkpoints, tested before the full outlay is committed. History
-supports this caution: the A380 was planned for far more units than the 251 finally delivered
-\src{F15}{web}, the 757 niche closed in 2004 \src{F14}{web}, and Airbus deliveries fell from
-863 to 566 in 2020 \src{F16}{web}. Backlogs can shrink.
+the break-even values into checkpoints, tested during phase~1 before the second payment is made.
+History supports this caution: the A380 was planned for far more units than the 251 finally
+delivered \src{F15}{web}, the 757 niche closed in 2004 \src{F14}{web}, and Airbus deliveries fell
+from 863 to 566 in 2020 \src{F16}{web}. Backlogs can shrink.
 
-\begin{table}[htbp]
+We select the two assumptions with the largest NPV impact and the lowest confidence
+(Appendix~\ref{app:evidence}): volume \assump{P02} and margin \assump{P04}. Price \assump{P03} has
+the same NPV impact but comes straight from the accounts, and the volume test reveals it at no
+extra cost, since deposit-backed orders show the price customers actually pay. The Y1 ramp-up
+\assump{P08} has low confidence but a small effect (a lost year lowers NPV to \texteuro{}\,68.2\,m,
+Table~\ref{tab:sens2}). The failure thresholds are close to the break-even values: 6 aircraft a year
+(break-even 6.0) and a margin of 5\,\% (break-even 5.2\,\%).
+
+\begin{table}[H]
 \centering\small
 \caption{Critical assumptions and how to test them}\label{tab:ddp}
 \begin{tabularx}{\textwidth}{L L L L}
@@ -135,8 +222,7 @@ Success: build phase~2. Failure: no further investment; first cut costs or raise
 \end{tabularx}
 \end{table}
 
-\paragraph{Is staging worth it?} Stage~1 costs about \texteuro{}\,100\,m (11\,\% of the
-outlay), lost if the checkpoints fail. If both are met (26 aircraft at \texteuro{}\,62\,m), the
-project NPV is about \texteuro{}\,158\,m. Staging therefore adds value if the probability of
-passing both checkpoints is above about 40\,\% ($100 / (158 + 100)$), compared with an NPV of
-$-$\texteuro{}\,35\,m for committing everything now.
+\paragraph{Owners and timing.} Both tests run until the end of year~2. The sales team owns the
+demand test and the A320 Family programme finance team owns the margin test.
+\textit{Next step:} if both succeed, build phase~2; if either fails, keep only the phase~1
+capacity and invest no more (Section~\ref{sec:recommendation}).

@@ -1,34 +1,59 @@
 \section{Recommendation}\label{sec:recommendation}
 
-\Fact Airbus is profitable (EBIT Adjusted \texteuro{}\,7.1\,bn), holds \texteuro{}\,12.2\,bn
-of net cash and generates about \texteuro{}\,4.5\,bn of free cash flow a year, but names engine
-supply as the main constraint on deliveries \src{F03}{pp.~2-5}. The \Product{} backlog is
-small relative to the group (461 aircraft in September 2025) \src{F11}{web}.
 
-\Assumption The project needs engines for about 24 extra aircraft a year and a net price of
-about \texteuro{}\,60\,m. Neither has been verified (P02, P03).
+\Fact Airbus is profitable (EBIT Adjusted \texteuro{}\,7.1\,bn \src{F03}{p.~2}), holds
+\texteuro{}\,12.2\,bn of net cash \src{F02}{p.~54} and generates about \texteuro{}\,4.8\,bn of free
+cash flow a year \src{F03}{p.~5}, so it can fund the capacity internally. Its rate target of 70--75
+by end-2027 is paced by engine supply \src{F03}{p.~2}, and inventories grew faster than revenue
+(10.4\,\% against 6.1\,\%) \src{F02}{p.~5}. The \Product{} backlog is small relative to the
+commercial backlog (about 461 aircraft in September 2025) \src{F11}{web}, and Airbus does not
+disclose how many of these are conversions of other A321 orders.
 
-\Interpretation On the illustrative figures, the project is marginal if engines are secured
-(NPV $-$\texteuro{}\,35\,m over 5 years, positive over 10) and clearly negative if they are not
-($-$\texteuro{}\,509\,m). Price, the US dollar and engine allocation decide the outcome, not
-demand in general.
+
+\Assumption The appraisal needs about 12 additional aircraft a year sold at a net price of about
+\texteuro{}\,58.0\,m, a margin of about 10.4\,\% and a cost of \texteuro{}\,113.8\,m
+\assump{P01--P04}. None of them is verified.
+
+
+\Interpretation On these illustrative figures, committing all the capacity at once creates value
+(NPV \texteuro{}\,93.9\,m, IRR 35.9\,\%) and survives a fall of about half in volume, price or
+margin. It does not survive them falling together: the pessimistic scenario gives
+$-$\texteuro{}\,26.7\,m (Table~\ref{tab:scen}). Staging gives \texteuro{}\,59.2\,m if demand is
+confirmed and \texteuro{}\,42.2\,m if it is not, against \texteuro{}\,93.9\,m and \texteuro{}\,12.4\,m
+for full commitment (Table~\ref{tab:staged}). Full commitment is better only if management is more
+than 46.2\,\% confident that the extra demand is real, and no \Product{}-specific evidence supports
+that today. The main risk is not liquidity but additionality and margin: the extra aircraft may be
+conversions of other A321s, may lack engines, or may earn less than the segment average
+
 
 \Judgement We recommend \textbf{approving \Decision{} in stages}.
-\textit{Stage 1:} about \texteuro{}\,100\,m of engineering and tooling, to keep the option
-open.
-\textit{Stage 2:} the remaining capex, released only when both checkpoints in
-Table~\ref{tab:ddp} are met within 180 days: engine commitments for at least 26 extra aircraft
-a year, and firm orders for at least 26 aircraft a year at a net price of at least
-\texteuro{}\,62\,m.
-\textit{Stop rule:} if either checkpoint fails, do not build dedicated capacity and supply the
-\Product{} from existing A321 lines.
+\textit{Phase~1:} build half of the capacity now (about \texteuro{}\,62.6\,m).
+\textit{Phase~2:} release the second half (about \texteuro{}\,62.6\,m) at the end of year~2, only if
+both checkpoints in Table~\ref{tab:ddp} are met: firm, deposit-backed orders for about 12 extra
+aircraft a year for years 3--5, excluding conversions and with engine slots confirmed, and a margin
+of about 10\,\% or more on the phase~1 aircraft.
+\textit{Stop rule:} if orders fall below 6 aircraft a year, are mostly conversions or have no
+engines, or if the margin is below about 5\,\%, keep only the phase~1 capacity and invest no more
+(NPV \texteuro{}\,42.2\,m in the weak-demand case). Between the thresholds, management should
+re-test before releasing any capital.
+
+\paragraph{What would change this recommendation.} If, before the decision, Airbus already held
+signed orders and engine commitments for the extra aircraft, confidence would exceed 46.2\,\% and
+full commitment would be better, worth \texteuro{}\,34.7\,m more if demand is confirmed. If the
+margin test pointed to less than 5\,\%, even phase~1 would be hard to justify.
+
+\paragraph{Limits of the analysis.} All product-level figures are illustrative proxies built from
+group and segment data. Airbus holds information we do not (orders, engine allocation, real cost),
+so the recommendation is about the logic of the decision and its thresholds, which should be
+recalibrated with internal data.
 
 \section*{Statement on the use of AI tools}
 \addcontentsline{toc}{section}{Statement on the use of AI tools}
-We used an LLM assistant (Claude) to locate primary sources, draft the structure of sections,
-and compute the illustrative NPV and sensitivity tables.
-\textcolor{todored}{\textbf{[TODO: confirm before submission]} All financial figures were
-checked against the \Company{} \FY{} press release and audited financial statements, with
-page references.}
+We used two LLM assistants, ChatGPT and Claude, to support background research on the
+\Product{} and its market, to look for primary sources, to check the values in our spreadsheet
+against the source documents, and to review and edit passages of this report against the
+spreadsheet and the assignment brief. The assistants could not open some Airbus documents, so
+the group downloaded the PDFs itself. All figures and page references were checked by group
+members against the audited financial statements, the results press release and the Annual Review.
 LLM output was not used as evidence. The consequential interactions are recorded in
 Appendix~\ref{app:ailog}.
